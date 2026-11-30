@@ -216,7 +216,7 @@ These are historical development settings, not validated optimal gains. Their ef
 
 ## Author
 
-**YOUR_NAME**  
+**PHAT TRAN** **QUANG NGUYEN** **CHUONG NGUYEN**
 Robotics and Mechatronics Engineering
 
 <!-- Replace the placeholders and remove any links you do not want to publish. -->

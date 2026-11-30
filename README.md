@@ -214,10 +214,13 @@ These are historical development settings, not validated optimal gains. Their ef
 
 <!-- Add the exact MPU6500 breakout and GA25-370 variant datasheets, and any libraries or algorithms used in the actual implementation. Credit third-party code and assets where applicable. -->
 
-## Author
+## MEMBERS
 
-**PHAT TRAN** **QUANG NGUYEN** **CHUONG NGUYEN**
+**PHAT TRAN** - OWNER
+**QUANG NGUYEN** - CONTRIBUTOR
+**CHUONG NGUYEN** - CONTRIBUTOR
 Robotics and Mechatronics Engineering
+Royal Melbourne Institute of Technology
 
 <!-- Replace the placeholders and remove any links you do not want to publish. -->
 [GitHub](https://github.com/YOUR_GITHUB_USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN_ID/) · [YouTube](https://www.youtube.com/@YOUR_CHANNEL)
